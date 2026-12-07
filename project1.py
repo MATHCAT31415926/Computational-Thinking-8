@@ -20,12 +20,12 @@ def name():
                 print(f"Yes, well I suppose your name isn't {h}")
                 print("Would you like to change it?")
                 j = input()
-                if "yes" or "Yes" in j:
+                if "yes" in j.lower():
                     print("Ok, I'll transfer you over to the name change department.")
                     time.sleep(3)
                     print(f"Hello, this is the name change department, I understand you said \"{k}\" would you like to change your name?")
                     j = input()
-                    if "yes" or "Yes" in j:
+                    if "yes" in j.lower():
                         print("Wonderful, you'll just need to enter your current name.")
                         print("I'm going to transfer you over to the name change portal.")
                         time.sleep(3)
@@ -33,7 +33,7 @@ def name():
                     else:
                         print(f"I'm sorry, I can't help with that, would you like me to transfer you to the \"{k}\" department")
                         j = input()
-                        if "yes" or "Yes" in j:
+                        if "yes" in j.lower():
                             print("Wonderful, doing that now")
                             time.sleep(3)
                             print("Hi, this is the \"{k}\" department, how can I help?")
