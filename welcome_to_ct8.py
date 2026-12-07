@@ -1,30 +1,29 @@
-print("Welcome to CT8!")
-print("Great job correctly setting up this codespace")
-print("We will be using this site for the majority of the projects for this class")
-print("Make sure you bookmark this page using the STAR icon in the top right corner of your browser")
-input("\n---Press Enter when you have bookmarked the page---\n")
+import os
 
+os.system("clear")
+def prin():
+    print("1. I have been to Canada twice")
+    print("2. I once accidentaly drank wine")
+    print("3. my middle name is 5 letters")
+    print("\n")
+prin()
 
-print("\n\n")
-print("This area is called the TERMINAL.")
-print("It shows messages and errors.")
-print("You also can type in the terminal.")
-name = input("\n---Type your name here, then press Enter---\n")
+print("enter the number of the lie!")
 
-print("\n\n")
-print(r"  _____ ____  __  __ _____    _______ _    _ _____ _   _ _  _______ _   _  _____    ___  ")
-print(r" / ____/ __ \|  \/  |  __ \  |__   __| |  | |_   _| \ | | |/ /_   _| \ | |/ ____|  / _ \ ")
-print(r"| |   | |  | | \  / | |__) |    | |  | |__| | | | |  \| | ' /  | | |  \| | |  __  | (_) |")
-print(r"| |   | |  | | |\/| |  ___/     | |  |  __  | | | | . ` |  <   | | | . ` | | |_ |  > _ < ")
-print(r"| |___| |__| | |  | | |         | |  | |  | |_| |_| |\  | . \ _| |_| |\  | |__| | | (_) |")
-print(r" \_____\____/|_|  |_|_|         |_|  |_|  |_|_____|_| \_|_|\_\_____|_| \_|\_____|  \___/ ")
-# text art from https://patorjk.com/software/taag/
+def what():
+    lie = input()
+    if(int(lie) == 3):
+        os.system("clear")
+        print("Very nice!")
+    elif(int(lie)>3 or int(lie)<1):
+        os.system("clear")
+        prin()
+        print("What?")
+        what()
+    else:
+        os.system("clear")
+        prin()
+        print("Nope!")
+        what()
 
-
-print(f"This codespace belongs to {name}")
-print("\n\n")
-                                                                                          
-                                                                                          
-                                  
-print("Now it's your turn:")
-print("Find this line (line 30) in the welcome_to_ct8.py file, then change the message to say a fact about you.")                                  
+what()
