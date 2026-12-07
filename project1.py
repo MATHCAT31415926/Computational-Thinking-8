@@ -14,7 +14,7 @@ def name():
             time.sleep(3)
             print("Hi! You have reached the name department, how can I help?")
             k = input()
-            print("Thank you, can you read my the error you encountered?")
+            print("Thank you, can you read me the error you encountered?")
             j = input()
             if "incorrect" in j:
                 print(f"Yes, well I suppose your name isn't {h}")
@@ -57,5 +57,5 @@ def name():
         else:
             print(f"Sorry, I don't know anything. Try turning it on and off again.")
     else:
-        print("no")
+        print("Please enter a number between 1 and 2")
 name()
