@@ -1,4 +1,25 @@
 import time
+play = ""
+hob = ""
+hot = ""
+fob = ""
+eos = ""
+cof = ""
+boe = ""
+
+def stop():
+    if play == "yesn't" or hob == "yesn't" or hot == "yesn't" or fob == "yesn't" or eos == "yesn't" or cof == "yesn't" or boe == "yesn't":
+        print("                    000  000                                                        000      ")            
+        print("111                 111  111                                                        111      ")               
+        print("222        2222     222  222    222              2222    222 222  222222222222      222   2222    22222222  ")
+        print("333333   33   333   333  333  333  333         333     333   333   333  33  333  333333 33   333   333  333 ")
+        print("444  444 444444444  444  444 444    444       444     444    444   444  44  444 44  444 444444444  444  444 ")
+        print("55   555 55         555  555  555  555         555     555   555   555  55  555 55  555 55         555  555 ")
+        print("666  666  666666   6666 6666    666              6666   666666666 6666  66  666  666666  666666   6666  666 ")
+                                                                                                            
+    else:
+        print("error, you lose.")
+    quit()
 
 print("welcome to the game")
 time.sleep(.5)
@@ -15,6 +36,16 @@ if play == "no":
     time.sleep(1)
     print("is not to play.")
     quit()
+elif play == "No":
+    time.sleep(1)
+    print("good choice.")
+    time.sleep(1)
+    print("the only way to win...")
+    time.sleep(1)
+    print("is not to play.")
+    quit()
+elif play == "yesn't":
+    stop()
 hob = input("you need food, do you want to hunt it or buy it? ")
 if hob == "hunt":
     hot = input("The only thing around is humans and trees. ")
@@ -46,19 +77,29 @@ if hob == "hunt":
             print("you lose")
             quit()
         else:
-            print("error, you lose.")
-            quit()
+            stop()
     else:
-        print ("error, you lose.")
-        quit()
+        stop()
 elif hob == "buy":
     eos = input("you have no money. You you want to earn it or steal it? ")
     if eos == "earn":
-        print("AI took all the jobs.")
-        time.sleep(.5)
-        print("You died of starvation.")
-        time.sleep(.5)
-        print("you lose.")
+        cof = input("Do you want a job in coding or farming? ")
+        if cof == "coding":
+            print("AI took all the coding jobs.")
+            time.sleep(.5)
+            print("You starve to death.")
+            time.sleep(.5)
+            print("you lose.")
+            quit()
+        elif cof == "farming":
+            print("you move to the country.")
+            time.sleep(.5)
+            print("your crops die from polution.")
+            time.sleep(.5)
+            print("you lose.")
+            quit()
+        else:
+            stop()
     elif eos == "steal":
         boe = input("do you want to rob the bank or Elon? ")
         if boe == "bank":
@@ -82,11 +123,8 @@ elif hob == "buy":
             print("you lose")
             quit()
         else:
-            print("error, you lose.")
-            quit()
+            stop()
     else:
-        print("error, you lose.")
-        quit()
+        stop()
 else:
-    print("error, you lose.")
-    quit()
+    stop()
