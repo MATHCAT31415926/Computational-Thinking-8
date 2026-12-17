@@ -1,5 +1,5 @@
 import time
-play = ""
+ply = ""
 hob = ""
 hot = ""
 fob = ""
@@ -8,7 +8,7 @@ cof = ""
 boe = ""
 
 def stop():
-    if play == "yesn't" or hob == "yesn't" or hot == "yesn't" or fob == "yesn't" or eos == "yesn't" or cof == "yesn't" or boe == "yesn't":
+    if ply == "yesn't" or hob == "yesn't" or hot == "yesn't" or fob == "yesn't" or eos == "yesn't" or cof == "yesn't" or boe == "yesn't":
         print("                    000  000                                                        000      ")            
         print("111                 111  111                                                        111      ")               
         print("222        2222     222  222    222              2222    222 222  222222222222      222   2222    22222222  ")
@@ -27,8 +27,8 @@ print("your answers will be one word only.")
 time.sleep(.5)
 print("[[CrAzY tRaNsFeR mUsIc]]")
 time.sleep(3)
-play = input("do you want to play? ")
-if play == "no":
+ply = input("do you want to play? ")
+if ply == "no":
     time.sleep(1)
     print("good choice.")
     time.sleep(1)
@@ -36,7 +36,7 @@ if play == "no":
     time.sleep(1)
     print("is not to play.")
     quit()
-elif play == "No":
+elif ply == "No":
     time.sleep(1)
     print("good choice.")
     time.sleep(1)
@@ -44,7 +44,7 @@ elif play == "No":
     time.sleep(1)
     print("is not to play.")
     quit()
-elif play == "yesn't":
+elif ply == "yesn't":
     stop()
 hob = input("you need food, do you want to hunt it or buy it? ")
 if hob == "hunt":
