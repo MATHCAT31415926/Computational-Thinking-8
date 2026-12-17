@@ -44,6 +44,8 @@ elif ply == "No":
     time.sleep(1)
     print("is not to play.")
     quit()
+elif ply == "unexpected":
+    print("yes")
 elif ply == "yesn't":
     stop()
 hob = input("you need food, do you want to hunt it or buy it? ")
